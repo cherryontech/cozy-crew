@@ -1,7 +1,7 @@
 import '../../styles/resource-hub.css';
 import Button from '../Button';
 import { Select, Option } from '../FormControl'
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { CareerAreaCards } from './data';
 
 interface CareerAreaStats {
@@ -24,10 +24,43 @@ interface CareerAreaCardProps {
     careerAreaData: CareerAreaCardData
 }
 
+const CareerAreaTypes = [
+    {label: 'All Career Types', value: 'All Career Types'},
+    {label: 'Product & Strategy', value: 'Product & Strategy'},
+    {label: 'Education', value: 'Education'},
+    {label: 'UX & Research', value: 'UX & Research'},
+    {label: 'Healthcare', value: 'Healthcare'},
+];
 
+const CareerLevels = [
+    {label: 'All Levels', value: 'All Levels'},
+    {label: 'Beginner', value: 'Beginner'},
+    {label: 'Intermediate', value: 'Intermediate'},
+]
 const ResourceHub = () => {
+    const [selectedCareerType, setSelectedCareerType] = useState('All Career Types');
+    const [selectedCareerLevel, setSelectedCareerLevel] = useState('All Levels');
 
+    const filteredCareerCards = CareerAreaCards.filter(
+        (card) =>
+            (selectedCareerType === 'All Career Types' ||
+                card.tag === selectedCareerType) &&
+            (selectedCareerLevel === 'All Levels' ||
+                card.stats.level === selectedCareerLevel)
+    );
 
+    const clearFilters = () => {
+        console.log('clearFilters');
+        setSelectedCareerType('All Career Types');
+        setSelectedCareerLevel('All Levels');
+    }
+
+    useEffect(() => {
+
+        console.log(`selectedCareerType: ${selectedCareerType}`);
+        console.log(`selectedCareerLevel: ${selectedCareerLevel}`);
+
+    }, [selectedCareerType, selectedCareerLevel]);
 
     return (<>
         <section className='rh-hero-section'>
@@ -57,12 +90,20 @@ const ResourceHub = () => {
         <section className="rh-career-area-section">
             <div className="section-container">
                 <div className='career-area-select'>
-                    <Select label='Career area'/>
-                    <Select label='Level'/>
-                    <button className='clear-filter-btn'>Clear all filters</button>
+                    <Select label='Career area' value={selectedCareerType} onChange={(e) => setSelectedCareerType(e.target.value)}>
+                        {CareerAreaTypes.map((option, index) => (
+                            <Option value={option.value} label={option.label}/>
+                        ))}
+                    </Select>
+                    <Select label='Level' value={selectedCareerLevel} onChange={(e) => setSelectedCareerLevel(e.target.value)}>
+                        {CareerLevels.map((option, index) => (
+                            <Option value={option.value} label={option.label}/>
+                        ))}
+                    </Select>
+                    <button onClick={clearFilters} className='clear-filter-btn'>Clear all filters</button>
                 </div>
                 <div className='career-area-cards-container'>
-                    {CareerAreaCards.map(card => (
+                    {filteredCareerCards.map(card => (
                         <CareerAreaCard careerAreaData={card}/>
                     ))}
                 </div>
@@ -102,8 +143,8 @@ const CareerAreaCard = ({ careerAreaData }: CareerAreaCardProps) => {
             <div className="stat level t-body3"><div>Level:</div><div className='font-bold'>{level}</div></div>
         </div>
         <div className='btn-list'>
-            <Button variant='secondary' className='career-area-card-btn' icon={null} href="#">{buttonText}</Button>
-            <Button variant='secondary' className='career-area-card-btn' icon={null} href="#">Save to my Progress</Button>
+            <Button variant='secondary' className='career-area-card-btn' icon={null} href="#"><span className='btn-text'>{buttonText}</span></Button>
+            <Button variant='secondary' className='career-area-card-btn' icon={null} href="#"><span className='btn-text'>Save to my Progress</span></Button>
         </div>
     </div>);
 }

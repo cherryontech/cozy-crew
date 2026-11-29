@@ -6,6 +6,9 @@ card border - #e7e4df
 
 section {
     padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .section-container {
@@ -17,6 +20,7 @@ section {
 }
 
 .tag {
+    text-transform: uppercase;
     color: #b92d73;
     font-weight: var(--font-weight-bold);
     font-size: 11px;
@@ -70,8 +74,12 @@ section {
     flex-direction: column;
 }
 
+.rh-career-area-section .section-container {
+    gap: 20px;
+}
+
 .career-area-select {
-    width: 95%;
+    width: 100%;
     border: 1px solid #e7e4df;
     border-radius: 15px;
     display: flex;
@@ -147,10 +155,17 @@ section {
 }
 
 .career-area-card-btn {
-    display: flex;
+    display: inline-flex;
     flex-wrap: wrap;
-    max-width: 165px;
-    max-height: 35px;
+    width: fit-content;
+    max-width: 260px;
+}
+
+.career-area-card-btn .btn-text {
+    flex: 1 1 auto;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
 }
 
 .rh-feedback-section {
@@ -178,6 +193,9 @@ section {
 }
 
 @media (min-width: 37.5rem){
+    section {
+        padding: 30px 25px; 
+    }
     .career-area-select {
         flex-direction: row;
         justify-content: start;
@@ -185,6 +203,7 @@ section {
         padding: 10px;
     }
     .career-area-cards-container {
+        width: 100%;
         display: grid;
         grid-template-columns: repeat(2, 1fr);
     }
