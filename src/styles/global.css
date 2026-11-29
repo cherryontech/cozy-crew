@@ -144,11 +144,11 @@
   }
 
   .select-container {
-    @apply flex flex-col gap-4 w-90;
+    @apply flex flex-col gap-4 max-w-90 items-center px-10; 
   }
 
   .select-tag {
-    @apply inline-flex min-w-[18rem] items-center justify-around gap-[10px] rounded-[10px] border-[1.25px] border-[#e7e4df] px-[13px] py-[15px];
+    @apply inline-flex min-w-[14rem] items-center justify-around gap-[10px] rounded-[10px] border-[1.25px] border-[#e7e4df] px-[13px] py-[15px];
   }
   
 }

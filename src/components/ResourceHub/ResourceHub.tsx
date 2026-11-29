@@ -1,8 +1,34 @@
-import '../styles/resource-hub.css';
-import Button from './Button';
-import { Select, Option } from './FormControl'
+import '../../styles/resource-hub.css';
+import Button from '../Button';
+import { Select, Option } from '../FormControl'
+import { useState } from 'react';
+import { CareerAreaCards } from './data';
+
+interface CareerAreaStats {
+    source: string
+    format: string
+    time: string
+    price: string
+    level: string
+}
+
+interface CareerAreaCardData {
+    tag: string
+    title: string
+    description: string
+    buttonText: string
+    stats: CareerAreaStats
+}
+
+interface CareerAreaCardProps {
+    careerAreaData: CareerAreaCardData
+}
+
 
 const ResourceHub = () => {
+
+
+
     return (<>
         <section className='rh-hero-section'>
             <div className="section-container">
@@ -33,8 +59,13 @@ const ResourceHub = () => {
                 <div className='career-area-select'>
                     <Select label='Career area'/>
                     <Select label='Level'/>
+                    <button className='clear-filter-btn'>Clear all filters</button>
                 </div>
-                
+                <div className='career-area-cards-container'>
+                    {CareerAreaCards.map(card => (
+                        <CareerAreaCard careerAreaData={card}/>
+                    ))}
+                </div>
             </div>
         </section>
         <section className="rh-feedback-section section-purple">
@@ -43,29 +74,36 @@ const ResourceHub = () => {
                 <h3 className='title font-bold'>Know a resource that you think we should add? See a broken or incorrect link?</h3>
                 <p className='description text-body2 p-text'>Fill out the related form to let us know. We'll review the answers before deciding to add suggested resources or fix reported errors.</p>
                 <div className='btn-list'>
-                    <Button variant='secondary' className='' icon={null} href='#'>Suggest a resource</Button>
-                    <Button variant='secondary' className='' icon={null} href='#'>Report an issue</Button>
+                    <Button variant='secondary' className='rh-btn' icon={null} href='#'>Suggest a resource</Button>
+                    <Button variant='secondary' className='rh-btn' icon={null} href='#'>Report an issue</Button>
                 </div>
             </div>
         </section>
     </>);
 }
 
-const CareerAreaCard = () => {
+const CareerAreaCard = ({ careerAreaData }: CareerAreaCardProps) => {
+    const { tag, title, description, buttonText, stats } = careerAreaData;
+    const { source, format, time, price, level } = stats;
+
     return (<div className="career-area-card">
-        <div className="tag"></div>
-        <div className="title"></div>
-        <p className="description"></p>
+        <div className='header'>
+            <div className="tag font-bold">{tag}</div>
+            <div>
+                <h3 className="title font-bold">{title}</h3>
+                <p className="p-text description">{description}</p>
+            </div>
+        </div>
         <div className="stats">
-            <div className="source"></div>
-            <div className="format"></div>
-            <div className="time"></div>
-            <div className="price"></div>
-            <div className="level"></div>
+            <div className="stat source t-body3"><div>Source:</div><div className=' font-bold'>{source}</div></div>
+            <div className="stat format t-body3"><div>Format:</div><div className='font-bold'>{format}</div></div>
+            <div className="stat time t-body3"><div>Time:</div><div className='font-bold'>{time}</div></div>
+            <div className="stat price t-body3"><div>Price:</div><div className='font-bold'>{price}</div></div>
+            <div className="stat level t-body3"><div>Level:</div><div className='font-bold'>{level}</div></div>
         </div>
         <div className='btn-list'>
-            <Button></Button>
-            <Button></Button>
+            <Button variant='secondary' className='career-area-card-btn' icon={null} href="#">{buttonText}</Button>
+            <Button variant='secondary' className='career-area-card-btn' icon={null} href="#">Save to my Progress</Button>
         </div>
     </div>);
 }
