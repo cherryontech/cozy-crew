@@ -96,7 +96,7 @@ const AboutPage = () => {
                 <h2 className='font-bold'>Promptful was born after we had heard one recurring question: “Where do I start?”</h2>
                     <p className='text-body2 p-text'>We at Promptful found that many women and other people of underrepresented genders across healthcare, education, UX, strategy, and other fields felt the same concern. They knew AI would shape their work, but they did not trust it. Not all jobs provided AI training either, so many women and their peers also didn’t have time to take lessons outside work. They worried about the careers they had worked so hard to build.</p>
                     <p className='text-body2 p-text'>That’s why we created Promptful. Women and their peers need a place that cares about their learning and focuses on the person instead of the tool. With our lessons and communities close by for support, these women and their peers have a place to prepare themselves for their new future.</p>
-                    <blockquote className='quote'><span className='quote-flourish' aria-hidden="true"/><div className='quote-text font-bold'><em>“Women and their peers need a place that cares about their learning and focuses on the person, not the tool.”</em></div></blockquote>
+                    <blockquote className='quote'><span className='quote-flourish' aria-hidden="true"/><div className='quote-text font-bold'><em>“Women and their peers need a place that cares about their learning and focuses on the person instead of the tool.”</em></div></blockquote>
                 </div>
             </div>
         </section>
