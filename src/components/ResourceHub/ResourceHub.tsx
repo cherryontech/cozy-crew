@@ -1,7 +1,7 @@
 import '../../styles/resource-hub.css';
 import Button from '../Button';
 import { Select, Option } from '../FormControl'
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { CareerAreaCards } from './data';
 
 interface CareerAreaStats {
@@ -16,6 +16,7 @@ interface CareerAreaCardData {
     tag: string
     title: string
     description: string
+    btnLink: string
     buttonText: string
     stats: CareerAreaStats
 }
@@ -50,18 +51,10 @@ const ResourceHub = () => {
     );
 
     const clearFilters = () => {
-        console.log('clearFilters');
         setSelectedCareerType('All Career Types');
         setSelectedCareerLevel('All Levels');
     }
-
-    useEffect(() => {
-
-        console.log(`selectedCareerType: ${selectedCareerType}`);
-        console.log(`selectedCareerLevel: ${selectedCareerLevel}`);
-
-    }, [selectedCareerType, selectedCareerLevel]);
-
+    
     return (<>
         <section className='rh-hero-section'>
             <div className="section-container">
@@ -100,12 +93,13 @@ const ResourceHub = () => {
                             <Option value={option.value} label={option.label}/>
                         ))}
                     </Select>
-                    <button onClick={clearFilters} className='clear-filter-btn'>Clear all filters</button>
+                    <button onClick={() => clearFilters()} className='clear-filter-btn'>Clear all filters</button>
                 </div>
+                <div className='filtered-cards-amount-container'><div className='filtered-cards-amount-text text-body3'>{filteredCareerCards.length} resources match your search</div></div>
                 <div className='career-area-cards-container'>
-                    {filteredCareerCards.map(card => (
+                    {(filteredCareerCards.length !== 0) ? filteredCareerCards.map(card => (
                         <CareerAreaCard careerAreaData={card}/>
-                    ))}
+                    )) : <ZeroCoursesElement clearFilters={() => clearFilters()}/>}
                 </div>
             </div>
         </section>
@@ -124,13 +118,13 @@ const ResourceHub = () => {
 }
 
 const CareerAreaCard = ({ careerAreaData }: CareerAreaCardProps) => {
-    const { tag, title, description, buttonText, stats } = careerAreaData;
+    const { tag, title, description, btnLink, buttonText, stats } = careerAreaData;
     const { source, format, time, price, level } = stats;
 
     return (<div className="career-area-card">
         <div className='header'>
             <div className="tag font-bold">{tag}</div>
-            <div>
+            <div className='text-container'>
                 <h3 className="title font-bold">{title}</h3>
                 <p className="p-text description">{description}</p>
             </div>
@@ -143,10 +137,21 @@ const CareerAreaCard = ({ careerAreaData }: CareerAreaCardProps) => {
             <div className="stat level t-body3"><div>Level:</div><div className='font-bold'>{level}</div></div>
         </div>
         <div className='btn-list'>
-            <Button variant='secondary' className='career-area-card-btn' icon={null} href="#"><span className='btn-text'>{buttonText}</span></Button>
+            <Button variant='secondary' target='_blank' className='career-area-card-btn' icon={null} href={`${btnLink}`}><span className='btn-text'>{buttonText}</span></Button>
             <Button variant='secondary' className='career-area-card-btn' icon={null} href="#"><span className='btn-text'>Save to my Progress</span></Button>
         </div>
     </div>);
+}
+
+const ZeroCoursesElement = ({clearFilters}) => {
+    console.log(`typeof clearFilters: ${clearFilters}`)
+    return (
+        <div className='zero-courses-element'>
+            <h2 className='font-bold'>No resources match those filters</h2>
+            <div className='text-body2'>Clear the filters to see the full curated library.</div>
+            <Button variant='primary' className='career-area-card-btn' icon={null} href="#" onClick={() => clearFilters()}>Clear filters</Button>
+        </div>
+    );
 }
 
 export default ResourceHub;

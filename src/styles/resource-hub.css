@@ -99,7 +99,15 @@ section {
     font-weight: var(--font-weight-bold);
 }
 
+.filtered-cards-amount-container {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    color: #504b50;
+}
+
 .career-area-cards-container {
+    width: 100%;
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -127,6 +135,14 @@ section {
     display: flex;
     flex-direction: column;
     gap: 15px;
+}
+
+.career-area-card .text-container {
+    height: 100px;
+}
+
+.career-area-card .description {
+    font-size: 13px;
 }
 
 .stats {
@@ -158,7 +174,7 @@ section {
     display: inline-flex;
     flex-wrap: wrap;
     width: fit-content;
-    max-width: 260px;
+    font-size: 12px;
 }
 
 .career-area-card-btn .btn-text {
@@ -166,6 +182,18 @@ section {
     min-width: 0;
     white-space: normal;
     overflow-wrap: anywhere;
+}
+
+.zero-courses-element {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #fff;
+    border: 2px dotted #e7e4df;
+    padding: 35px;
+    border-radius: 15px;
 }
 
 .rh-feedback-section {
@@ -207,10 +235,16 @@ section {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
     }
+    .zero-courses-element {
+        grid-area: 2 / 1 / 2 / 4;
+    }
 }
 @media (min-width: 56rem){
     .career-area-cards-container {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+    .career-area-card {
     }
 }
