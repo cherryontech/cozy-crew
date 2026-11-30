@@ -71,7 +71,7 @@ const job_cards: JobCardProps[] = [
 
 const knowledge_cards: CareerKnowledgeCard[] = [
     { logo: career_healthcare, title: 'Healthcare' },
-    { logo: career_ux_design, title: 'UX & Design' },
+    { logo: career_ux_design, title: 'UX & Research' },
     { logo: career_product_strategy, title: 'Product & Strategy' },
     { logo: career_education, title: 'Education' },
     { logo: career_more_areas, title: 'More Career Areas' },
