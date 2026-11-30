@@ -27,10 +27,10 @@ interface CareerAreaCardProps {
 
 const CareerAreaTypes = [
     {label: 'All Career Types', value: 'All Career Types'},
+    {label: 'Healthcare', value: 'Healthcare'},
+    {label: 'UX & Research', value: 'UX & Research'},
     {label: 'Product & Strategy', value: 'Product & Strategy'},
     {label: 'Education', value: 'Education'},
-    {label: 'UX & Research', value: 'UX & Research'},
-    {label: 'Healthcare', value: 'Healthcare'},
 ];
 
 const CareerLevels = [
@@ -62,7 +62,7 @@ const ResourceHub = () => {
                     <div className="tag text-body3">RESOURCE HUB</div>
                     <h1 className='font-bold'>Discover other lessons from around the web</h1>
                     <div className='p-wrapper'>
-                        <p className='text-body2 p-text'>Check out these Al lessons and resources from Al professionals outside Promptful. Compare each source, lesson format, learning time, course price, and skill level to choose the best resource for you before you commit. These external resources will take you off our website and open in a new tab.</p>
+                        <p className='text-body2 p-text'>Check out these Al lessons and resources from Al professionals outside Promptful. Compare each source, lesson format, learning time, course price, and skill level to choose the best resource for you before you commit. These external resources will take you out of our website and open in a new tab.</p>
                         <p className='text-body2 p-text'>Like a lesson but not ready to start? Save it to My Progress to begin later.</p>
                     </div>
                 </div>                
@@ -74,7 +74,7 @@ const ResourceHub = () => {
                         </div>
                         <h3 className='title font-bold'>About external resource</h3>
                         <p className='description text-body2 p-text'>
-                            The learning resources on this page are provided by third-party organizations. Opening their links will take you outside Promptful. Although we approve external sites by relevance, keep in mind that each site maintains its own content, accessibility, privacy, and security practices.
+                            The learning resources on this page are provided by third-party organizations. Opening their links will take you outside Promptful. Although we approve external sites by their relevance, keep in mind that each site maintains its own content, accessibility, privacy, and security practices.
                         </p>
                     </div>
                 </div>
@@ -138,7 +138,7 @@ const CareerAreaCard = ({ careerAreaData }: CareerAreaCardProps) => {
         </div>
         <div className='btn-list'>
             <Button variant='secondary' target='_blank' className='career-area-card-btn' icon={null} href={`${btnLink}`}><span className='btn-text'>{buttonText}</span></Button>
-            <Button variant='secondary' className='career-area-card-btn' icon={null} href="#"><span className='btn-text'>Save to my Progress</span></Button>
+            <Button variant='secondary' className='career-area-card-btn' icon={null} href="#"><span className='btn-text'>Save to My Progress</span></Button>
         </div>
     </div>);
 }
