@@ -92,11 +92,10 @@ const CareersLibraryPage = () => {
         <section className='cl-hero-section'>
             <div className='cl-hero-content'>
                 <div className='tag text-body3'>CAREERS LIBRARY</div>
-                <h1 className='font-bold'>Find the job in which your skills can go further</h1>
+                <h1 className='font-bold'>Find the job that furthers your skills</h1>
                 <p className='text-body2 p-text'>
                     Explore career paths that work with AI, get the skills employers value, and take a
-                    practical learning path at your pace, all designed with women's lives, jobs, and
-                    career transitions in mind.
+                    practical learning path at your pace, all designed with the lives, jobs, and career transitions of women and their peers in mind.
                 </p>
                 <Button variant='primary' href='/learning-path' icon={null} className='cl-hero-btn'>Explore job pathways →</Button>
             </div>
@@ -104,7 +103,7 @@ const CareersLibraryPage = () => {
                 <figure className='cl-hero-figure'>
                     <ImageAsset
                         asset={hero_community_woman_laptop}
-                        alt="Woman working on a career framework at a laptop in a modern office"
+                        alt="A professional woman working on a laptop"
                     />
                     <div className='cl-stat-card'>
                         <p className='cl-stat-text'>+319 roles in our growing library</p>
@@ -176,11 +175,11 @@ const CareersLibraryPage = () => {
                 <div className='keep-going-header'>
                     <div className='tag text-body3'>KEEP GOING</div>
                     <h2 className='font-bold'>AI is for everyone</h2>
-                    <p className='text-body2 p-text'>Everyone can get better at a skill if they keep practicing. Growing in AI allows women and their peers to grow in their careers and get the job and recognition they deserve.</p>
+                    <p className='text-body2 p-text'>Everyone can get better at a skill if they keep practicing. Growing in AI allows women and their peers to grow in their careers and get the jobs and recognition they deserve.</p>
                 </div>
                 <div className='keep-going-image-wrap'>
                     <div className='keep-going-figure'>
-                    <ImageAsset asset={roles_keep_going} alt='image of five wommen at a table'/>
+                    <ImageAsset asset={roles_keep_going} alt='Women collaborating around a table'/>
                     </div>
                 </div>
             </div>
@@ -190,9 +189,9 @@ const CareersLibraryPage = () => {
             <div className='start-journey-header'>
                 <div className='tag text-body3'>START YOUR JOURNEY TODAY</div>
                 <h2 className='font-bold'>Discover a learning path that moves you forward</h2>
-                <p className='text-body2 p-text'>Answer a few questions and get a career-based learning path shaped around your experience and goals.</p>
+                <p className='text-body2 p-text'>Answer a few questions to get a career-based learning path shaped by your experience and goals.</p>
             </div>
-            <Button variant='primary' href='/learning-path' icon={null} className='start-journey-btn'>Find my learning path →</Button>
+            <Button variant='primary' href='/learning-path' icon={null} className='start-journey-btn'>Get my learning path →</Button>
             </div>
         </section>
     </>);
@@ -212,7 +211,7 @@ const JobCard = ({ title, description, skills, growth }: JobCardProps) => {
                 <h3 className='font-bold'>{title}</h3>
                 <p className='text-body3 p-text'>{description}</p>
                 <p className='text-body3 cl-skills'>{skills.join(' · ')}</p>
-                <a href={`/#`} className='text-body3 cl-role-link'>View {title} role →</a>
+                <a href={`/#`} className='text-body3 cl-role-link'>View the {title} role →</a>
             </div>
         </div>
     );
