@@ -56,21 +56,21 @@ const impact_cards = [
 
 const AboutPage = () => {
     return (<>
-        <section className="hero-section">
+        <section className="hero-section" aria-labelledby='home-title'>
             <div className='section-container'>
                 <div className='left-container-hero'> 
                     <div className='tag-container'>
-                        <div className='tag'>ABOUT</div>
+                        <label className='tag'>ABOUT</label>
                     </div>
-                    <h1 className='font-bold'>We are Promptful</h1>
+                    <h1 className='home-title font-bold'>We are Promptful</h1>
                     <p className='text-body2'>We want to close the gap between potential and opportunity for women and queer people by encouraging them to use AI in their everyday work.</p>
                     <div className='button-container'>
-                        <Button variant='primary' href='#' icon={null}>Explore my learning path</Button>
+                        <Button variant='primary' href='learning-path' icon={null}>Explore my learning path</Button>
                     </div>
                 </div>
                 <div className='image-container'>
                     <figure className='hero-figure'>
-                        <ImageAsset asset={hero_about_women_laptop} alt="image of two women with a laptop" />
+                        <ImageAsset asset={hero_about_women_laptop} alt="two women in professional attire smile as they look down at a laptop screen depicting a graph while the woman nearest to it is pointing at the graph" />
                         <figcaption className='hero-caption'>
                             The future of work should be shaped by more women and other people of underrepresented genders, not fewer.
                         </figcaption>
@@ -78,56 +78,56 @@ const AboutPage = () => {
                 </div>
             </div>
         </section>
-        <section className="mission-section">
+        <section className="mission-section" aria-labelledby='mission-title'>
             <div className='section-container'>
             <div className='tag-container'>
-                    <div className='tag'>OUR MISSION</div>
+                    <label className='tag'>OUR MISSION</label>
             </div>
-                <h2 className='font-bold'>We help women and other people of underrepresented genders build their AI skills.</h2>
+                <h2 className='mission-title font-bold'>We help women and other people of underrepresented genders build their AI skills.</h2>
             </div>
         </section>
-        <section className="story-section">
+        <section className="story-section" aria-labelledby='section-title'>
             <div className='section-container'>
-                <div className='tag'>OUR STORY</div>
+                <label className='tag'>OUR STORY</label>
                 <div className='image-container'>
                     <ImageAsset asset={story_workshop} alt="image of women in a workshop"/>
                 </div>
                 <div className="text-container">
-                <h2 className='font-bold'>Promptful was born after we had heard one recurring question: “Where do I start?”</h2>
+                <h2 className='section-title font-bold'>Promptful was born after we had heard one recurring question: “Where do I start?”</h2>
                     <p className='text-body2 p-text'>We at Promptful found that many women and other people of underrepresented genders across healthcare, education, UX, strategy, and other fields felt the same concern. They knew AI would shape their work, but they did not trust it. Not all jobs provided AI training either, so many women and their peers also didn’t have time to take lessons outside work. They worried about the careers they had worked so hard to build.</p>
                     <p className='text-body2 p-text'>That’s why we created Promptful. Women and their peers need a place that cares about their learning and focuses on the person, not the tool. With our lessons and communities close by for support, these women and their peers have a place to prepare themselves for their new future.</p>
                     <blockquote className='quote'><span className='quote-flourish' aria-hidden="true"/><div className='quote-text font-bold'><em>“Women and their peers need a place that cares about their learning and focuses on the person, not the tool.”</em></div></blockquote>
                 </div>
             </div>
         </section>
-        <section className="problem-section">
+        <section className="problem-section" aria-labelledby='problem-title'>
             <div className='section-container'>
                 <div className='left-container'>
-                    <div className='tag'>THE PROBLEM WE’RE SOLVING</div>
-                    <h2 className='font-bold'>The AI Career Gap</h2>
+                    <label className='tag'>THE PROBLEM WE’RE SOLVING</label>
+                    <h2 className='problem-title font-bold'>The AI Career Gap</h2>
                     <p className='text-body2 p-text'>Talent is everywhere, but access to opportunity is not. Despite their job experience, women and their peers are underrepresented in both AI-based careers and AI-building jobs. They are also less likely to receive employer-sponsored upskilling in AI. Promptful fills the void and teaches women and their peers AI skills that prepare them to join those who shape the AI of tomorrow.</p>
-                    <div className="bullet-list">
-                        <div className="bullet-point">
+                    <ul className="bullet-list">
+                        <li className="bullet-point">
                             <span className="bullet-point-flourish" />
-                            <div className="bullet-point-text text-body3 p-text">
+                            <div className="bullet-point-text text-body2 p-text">
                             Provided training often doesn’t relate to their jobs.
                             </div>
-                        </div>
+                        </li>
 
-                        <div className="bullet-point">
+                        <li className="bullet-point">
                             <span className="bullet-point-flourish" />
-                            <div className="bullet-point-text text-body3 p-text">
+                            <div className="bullet-point-text text-body2 p-text">
                             Having fewer AI skills makes it more difficult for women to be rewarded at work.
                             </div>
-                        </div>
+                        </li>
 
-                        <div className="bullet-point">
+                        <li className="bullet-point">
                             <span className="bullet-point-flourish" />
-                            <div className="bullet-point-text text-body3 p-text">
+                            <div className="bullet-point-text text-body2 p-text">
                             Learning alone makes persistence harder than it needs to be.
                             </div>
-                        </div>
-                        </div>
+                        </li>
+                        </ul>
                 </div>
                 <div className='right-container'>
                     <div className='progress-bar-container'>
@@ -138,10 +138,10 @@ const AboutPage = () => {
                 </div>
             </div>
         </section>
-        <section className="learning-section">
+        <section className="learning-section" aria-labelledby='learning-title'>
             <div className='section-container'>
-                <div className='tag'>HOW WE WORK</div>
-                <h2 className='font-bold'>Learning designed to increase momentum</h2>
+                <label className='tag'>HOW WE WORK</label>
+                <h2 className='learning-title font-bold'>Learning designed to increase momentum</h2>
                 <p className='text-body3 p-text'>Promptful combines elements that traditional learning platforms leave separate.</p>
                 <div className='learning-cards-list'>
                     {learning_cards.map(card => (
@@ -150,47 +150,47 @@ const AboutPage = () => {
                 </div>
             </div>
         </section>
-        <section className="values-section">
+        <section className="values-section" aria-labelledby='values-title'>
             <div className='section-container'>
                 <div className='value-top'>
-                    <div className='tag'>OUR VALUES</div>
-                    <h3 className='font-bold'>Human possibility before technical novelty.</h3>
+                    <label className='tag'>OUR VALUES</label>
+                    <h3 className='values-title font-bold'>Human possibility before technical novelty.</h3>
                     <p className='text-body3 p-text'>
                         Learners are the focus, not their initial AI skills.
                     </p>
                 </div>
-                <div className='values-bottom-list'>
-                    <div className='value-card'>
+                <ul className='values-bottom-list'>
+                    <li className='value-card'>
                         <h3 className='font-bold'>Relevant over generic</h3>
                         <p className='text-body3 p-text'>
                             Learners gain skills related to their work.
                         </p> 
-                    </div>
-                    <div className='value-card'>
+                    </li>
+                    <li className='value-card'>
                         <h3 className='font-bold'>Belonging by design</h3>
                         <p className='text-body3 p-text'>
                             Community and representation build confidence.
                         </p> 
-                    </div>
-                    <div className='value-card'>
+                    </li>
+                    <li className='value-card'>
                         <h3 className='font-bold'>Humanity over automation</h3>
                         <p className='text-body3 p-text'>
                             AI should work alongside human judgment but never replace it.
                         </p> 
-                    </div>
-                    <div className='value-card'>
+                    </li>
+                    <li className='value-card'>
                         <h3 className='font-bold'>Progress with evidence</h3>
                         <p className='text-body3 p-text'>
                             Completions and milestones mark the successes of our learners.
                         </p> 
-                    </div>
-                </div>
+                    </li>
+                </ul>
             </div>
         </section>
-        <section className="impact-section">
+        <section className="impact-section" aria-labelledby='impact-title'>
             <div className='section-container'>
-                <div className='tag'>OUR IMPACT SO FAR</div>
-                <h2 className='font-bold'>Skills you can use. Confidence you can see.</h2>
+                <label className='tag'>OUR IMPACT SO FAR</label>
+                <h2 className='impact-title font-bold'>Skills you can use. Confidence you can see.</h2>
                 <div className='impact-card-list'>
                     {impact_cards.map(card => (
                         <ImpactCard title={card.title} description={card.description}/>
@@ -198,11 +198,11 @@ const AboutPage = () => {
                 </div>
             </div>
         </section>
-        <section className="teammember-section">
+        <section className="teammember-section" aria-labelledby='teammember-title'>
             <div className='section-container'>
             <div className='text-container'>
-                    <div className='tag'>THE PEOPLE BEHIND PROMPTFUL</div>
-                    <h2 className='font-bold'>Educators, technologists, and career counselors</h2>
+                    <label className='tag'>THE PEOPLE BEHIND PROMPTFUL</label>
+                    <h2 className='teammember-title font-bold'>Educators, technologists, and career counselors</h2>
                     <p className='text-body2 p-text'>We are a multidisciplinary team united by a belief that opportunity should grow alongside innovation.</p>
                 </div>
                 <div className='member-card-list'>
@@ -212,15 +212,15 @@ const AboutPage = () => {
                 </div>
             </div>
         </section>
-        <section className="quiz-section">
+        <section className="quiz-section" aria-labelledby='quiz-title'>
             <div className='section-container'>
-                <div className='tag'>YOU MATTER HERE</div>
-                <h2 className='font-bold'>You belong in what comes next</h2>
+                <label className='tag'>YOU MATTER HERE</label>
+                <h2 className='quiz-title font-bold'>You belong in what comes next</h2>
                 <p className='text-body2 p-text'>Learn practical AI skills for the future and join our communities for support.</p>
                 
                 <div className='button-container'>
-                    <Button variant='primary' href='#' className='' icon={null}>Take our Pathfinder Quiz and start learning</Button>
-                    <Button variant='secondary' href='#' className='' icon={null}>Learn about our Communities</Button>
+                    <Button variant='primary' href='/pathfinder-quiz' className='' icon={null}>Take our Pathfinder Quiz and start learning</Button>
+                    <Button variant='secondary' href='/communities' className='' icon={null}>Learn about our Communities</Button>
                 </div>
             </div>
         </section>
