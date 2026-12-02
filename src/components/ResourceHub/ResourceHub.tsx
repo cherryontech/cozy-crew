@@ -85,20 +85,20 @@ const ResourceHub = () => {
                 <div className='career-area-select'>
                     <Select label='Career area' value={selectedCareerType} onChange={(e) => setSelectedCareerType(e.target.value)}>
                         {CareerAreaTypes.map((option, index) => (
-                            <Option value={option.value} label={option.label}/>
+                            <Option value={option.value} label={option.label} key={index}/>
                         ))}
                     </Select>
                     <Select label='Level' value={selectedCareerLevel} onChange={(e) => setSelectedCareerLevel(e.target.value)}>
                         {CareerLevels.map((option, index) => (
-                            <Option value={option.value} label={option.label}/>
+                            <Option value={option.value} label={option.label} key={index}/>
                         ))}
                     </Select>
                     <button onClick={() => clearFilters()} className='clear-filter-btn'>Clear all filters</button>
                 </div>
                 <div className='filtered-cards-amount-container'><div className='filtered-cards-amount-text text-body3'>{filteredCareerCards.length} resources match your search</div></div>
                 <div className='career-area-cards-container'>
-                    {(filteredCareerCards.length !== 0) ? filteredCareerCards.map(card => (
-                        <CareerAreaCard careerAreaData={card}/>
+                    {(filteredCareerCards.length !== 0) ? filteredCareerCards.map((card, index) => (
+                        <CareerAreaCard careerAreaData={card} key={index}/>
                     )) : <ZeroCoursesElement clearFilters={() => clearFilters()}/>}
                 </div>
             </div>
