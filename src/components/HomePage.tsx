@@ -47,33 +47,33 @@ interface ExplortationCardProps {
 
 const HomePage = () => {
     return (<>
-        <section className='hero-section'>
+        <section className='hero-section' aria-labelledby='home-title'>
             <div className="section-container">
                 <div className="left-container-hero">
-                    <div className='tag text-body3'>CRAFTING PATHS & GUIDING FUTURES</div>
-                    <h1 className='font-bold'>Grow in AI. Direct your future.</h1>
+                    <label className='tag text-body3'>CRAFTING PATHS & GUIDING FUTURES</label>
+                    <h1 className='home-title font-bold'>Grow in AI. Direct your future.</h1>
                     <p className='text-body2 p-text'>
                         We at PROMPTFUL aim to encourage women and other underrepresented genders to grow AI skills for today's job market. Many jobs now rely on AI, but women and other underrepresented genders often don't receive the necessary AI training. That ends today with PROMPTFUL.
                     </p>
                     <p className='text-body2 p-text'>
                         Ready to begin your AI learning journey? Take our Pathfinder Quiz to get personalized lessons and explore curated resources from around the web to upskill in AI for your career. The workforce is evolving, and you change along with it.
                     </p>
-                    <Button variant='primary' icon={arrow_right_ink_16} href="/#" className="hero-btn">Start learning</Button>
+                    <Button variant='primary' icon={arrow_right_ink_16} href="/pathfinder-quiz" className="hero-btn">Start learning</Button>
                 </div>
                 <div className="image-container-hero">
-                    <ImageAsset asset={hero_home_image} alt="hero image of a woman with a laptop" width={600}/>
+                    <ImageAsset asset={hero_home_image} alt="hero image of a woman in professional attire sitting down and smiling at her laptop with a notebook and pen to her left" width={600}/>
                 </div>
             </div>
             
         </section>
-        <section className='path-section'>
+        <section className='path-section' aria-labelledby='path-title'>
             <div className='section-container'>
             <div className='section-container-path'>
                 <div className='left-container-path'>
-                    <div className='tag text-body3'>YOUR OWN PATH</div>
-                    <h2 className='font-bold'>Courses designed for you</h2>
+                    <label className='tag text-body3'>YOUR OWN PATH</label>
+                    <h2 className='path-title font-bold'>Courses designed for you</h2>
                     <p className='text-container text-body3 p-text'>Set your career area, current AI skill level, and daily learning time to get personalized AI lessons with practical applications and real-world exercises.</p>
-                    <Button variant='primary' icon={null} href="/#" className='path-section-btn'>Take the Pathfinder Quiz to create my learning path</Button>
+                    <Button variant='primary' icon={null} href="/pathfinder-quiz" className='path-section-btn'>Take the Pathfinder Quiz to create my learning path</Button>
                 </div>
                     <div className="path-section-card">
                         <h3 className='font-bold'>How our 3-question quiz works</h3>
@@ -92,33 +92,33 @@ const HomePage = () => {
             </div>
             <div className='section-container'>
                 <div className='path-card-list'>
-                    {path_cards.map(card => (
-                            <PathCard icon={card.icon} bg_color={card.bg_color} title={card.title} text={card.text}/>
+                    {path_cards.map((card, index) => (
+                            <PathCard key={index} icon={card.icon} bg_color={card.bg_color} title={card.title} text={card.text}/>
                     ))}
                 </div>
             </div>
         </section>
-        <section className='exploration-section'>
+        <section className='exploration-section' aria-labelledby='exploration-title'>
         <div className='section-container'>
             <div className='text-container'>
-                <div className='tag text-body3'>COMMON LEARNING PATHS</div>
-                <h2 className='font-bold'>Explore by career area</h2>
+                <label className='tag text-body3'>COMMON LEARNING PATHS</label>
+                <h2 className='exploration-title font-bold'>Explore by career area</h2>
                 <p className='p-text'>Skip the Pathfinder Quiz and dive straight into learning in your field.</p>
             </div>
 
                 <div className='exploration-card-list'>
-                    {exploration_cards.map(card => (
-                        <ExplorationCard icon={card.icon} title={card.title}/>
+                    {exploration_cards.map((card, index) => (
+                        <ExplorationCard key={index} icon={card.icon} title={card.title}/>
                     ))}
                 </div> 
             </div>
-            <Button variant='secondary' icon={arrow_right_ink_16} href="/#">Explore our Career Library </Button>
+            <Button variant='secondary' icon={arrow_right_ink_16} href="/careers-library">Explore our Career Library </Button>
         </section>
-        <section className='communities-section'>
-            <div className='tag'>GROW WITH PEERS</div>
-            <h2 className='font-bold'>Become a part of one of our many communities</h2>
+        <section className='communities-section' aria-labelledby='communities-title'>
+            <label className='tag'>GROW WITH PEERS</label>
+            <h2 className='communities-title font-bold'>Become a part of one of our many communities</h2>
             <p className='text-container p-text'>Learning is better when done together. Join PROMPTFUL communities to connect with peers, share what you’re learning, and get support on your learning journey.</p>
-            <Button variant='secondary' icon={arrow_right_ink_16} href="/#">Learn about our Communities</Button>
+            <Button variant='secondary' icon={arrow_right_ink_16} href="/communities">Learn about our Communities</Button>
         </section>
     </>);
 }
