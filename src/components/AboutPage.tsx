@@ -34,21 +34,21 @@ export const assetSrc = (asset: Asset) =>
 
 
 const team_members = [
-    {name: "Leila Morgan", image: team_leila_morgan, description: "Founder & CEO of Promptful"},
-    {name: "Mai Train", image: team_mai_tran, description: "Founder & CEO of Promptful"},
-    {name: "Nia Okafor", image: team_nia_okafor, description: "Founder & CEO of Promptful"},
-    {name: "Sofia Alvarez", image: team_sofia_alvarez, description: "Founder & CEO of Promptful"},
+    {name: "Dr. Leila Morgan", image: team_leila_morgan, description: "Founder & CEO of Promptful"},
+    {name: "Dr. Mai Train", image: team_mai_tran, description: "Community Lead"},
+    {name: "Dr. Nia Okafor", image: team_nia_okafor, description: "Chief Learning Officer"},
+    {name: "Dr. Sofia Alvarez", image: team_sofia_alvarez, description: "Head of Product"},
 ];
 
 const learning_cards = [
-    {tag: "01", title: "Start with your role", description: "We use your chosen career area to create lessons that matter in your field."},
-    {tag: "02", title: "Learn in small steps", description: "Short lessons fit into the busy schedules of work, care, and life."},
-    {tag: "03", title: "Grow with people", description: "Live workshops with peers and mentors turn isolated learning into shared confidence."},
-    {tag: "04", title: "Connect with opportunity", description: "Learners can now use their new AI expertise."},
+    {tag: "1", title: "Start with your role", description: "We use your chosen career area to create lessons that matter in your field."},
+    {tag: "2", title: "Learn in small steps", description: "Short lessons fit into the busy schedules of work, care, and life."},
+    {tag: "3", title: "Grow with people", description: "Live workshops with peers and mentors turn isolated learning into shared confidence."},
+    {tag: "4", title: "Connect with opportunity", description: "Learners can now use their new AI expertise."},
 ];
 
 const impact_cards = [
-    {title: "12.4k", description: "Women in our many communities"},
+    {title: "12.4k", description: "Learners in our many communities"},
     {title: "87%", description: "Use a skill within 30 days"},
     {title: "3.2×", description: "More job clarity"},
     {title: "91%", description: "Feel more confident about using AI"},
@@ -90,13 +90,13 @@ const AboutPage = () => {
             <div className='section-container'>
                 <label className='tag'>OUR STORY</label>
                 <div className='image-container'>
-                    <ImageAsset asset={story_workshop} alt="image of women in a workshop"/>
+                    <ImageAsset asset={story_workshop} alt="Women discussing learning paths at a Promptful workshop"/>
                 </div>
                 <div className="text-container">
                 <h2 className='section-title font-bold'>Promptful was born after we had heard one recurring question: “Where do I start?”</h2>
                     <p className='text-body2 p-text'>We at Promptful found that many women and other people of underrepresented genders across healthcare, education, UX, strategy, and other fields felt the same concern. They knew AI would shape their work, but they did not trust it. Not all jobs provided AI training either, so many women and their peers also didn’t have time to take lessons outside work. They worried about the careers they had worked so hard to build.</p>
-                    <p className='text-body2 p-text'>That’s why we created Promptful. Women and their peers need a place that cares about their learning and focuses on the person, not the tool. With our lessons and communities close by for support, these women and their peers have a place to prepare themselves for their new future.</p>
-                    <blockquote className='quote'><span className='quote-flourish' aria-hidden="true"/><div className='quote-text font-bold'><em>“Women and their peers need a place that cares about their learning and focuses on the person, not the tool.”</em></div></blockquote>
+                    <p className='text-body2 p-text'>That’s why we created Promptful. Women and their peers need a place that cares about their learning and focuses on the person instead of the tool. With our lessons and communities close by for support, these women and their peers have a place to prepare themselves for their new future.</p>
+                    <blockquote className='quote'><span className='quote-flourish' aria-hidden="true"/><div className='quote-text font-bold'><em>“Women and their peers need a place that cares about their learning and focuses on the person instead of the tool.”</em></div></blockquote>
                 </div>
             </div>
         </section>
@@ -175,7 +175,7 @@ const AboutPage = () => {
                     <li className='value-card'>
                         <h3 className='font-bold'>Humanity over automation</h3>
                         <p className='text-body3 p-text'>
-                            AI should work alongside human judgment but never replace it.
+                            AI works alongside human judgment and never replaces it.
                         </p> 
                     </li>
                     <li className='value-card'>
