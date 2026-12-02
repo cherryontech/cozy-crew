@@ -77,4 +77,3 @@ export const Textarea = ({label="", name, rows, cols, placeholder}: TextareaProp
         <textarea className='textarea' placeholder={placeholder} name={name} rows={rows} cols={cols}></textarea>
     </label>);
 }
-
