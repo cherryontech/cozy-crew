@@ -1,8 +1,9 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react'
 import '../styles/header.css'
 import ImageAsset from './ImageAsset'
 import Button from './Button'
 import promptfulLogo from '../assets/promptful-logo.svg'
+import { readQuizAnswers } from '../data/pathfinderResults'
 
 const dropdownLinks = [
     { title: 'Pathfinder Quiz', href: '/pathfinder-quiz' },
@@ -13,27 +14,63 @@ const dropdownLinks = [
 ]
 
 const DropdownMenu = () => {
-    const [isMenuOpen, setIsMenuOpen] = useState(false);
-    const toggleMenu = () => { setIsMenuOpen(!isMenuOpen)}
+    const [isMenuOpen, setIsMenuOpen] = useState(false)
+    const [quizComplete, setQuizComplete] = useState(false)
+    const [pathname, setPathname] = useState('')
+    const toggleMenu = () => {
+        setIsMenuOpen(!isMenuOpen)
+    }
+
+    useEffect(() => {
+        setQuizComplete(readQuizAnswers() !== null)
+        setPathname(window.location.pathname)
+    }, [])
+
+    const links = dropdownLinks.map((link) =>
+        link.href === '/pathfinder-quiz' && quizComplete
+            ? {
+                  title: 'Pathfinder Quiz Results',
+                  href: '/pathfinder-quiz-results',
+              }
+            : link
+    )
 
     return (
         <>
-            <button type="button" className="learn-link text-body1" onClick={toggleMenu}>
-                Learn <span className={`learn-dropdown-arrow ${isMenuOpen ? `clicked` : ``}`}></span>
+            <button
+                type="button"
+                className="learn-link text-body1"
+                onClick={toggleMenu}
+                aria-expanded={isMenuOpen}
+                aria-controls={isMenuOpen ? 'learn-menu' : undefined}
+            >
+                Learn{' '}
+                <span
+                    className={`learn-dropdown-arrow ${isMenuOpen ? `clicked` : ``}`}
+                ></span>
             </button>
 
             {isMenuOpen && (
-                <div className="learn-dropdown-menu">
+                <div className="learn-dropdown-menu" id="learn-menu">
                     <div className="dropdown-container text-body3 font-semibold">
-                        {dropdownLinks.map((link, index) => {
+                        {links.map((link) => {
                             return (
-                                <a className="dropdown-link" href={link.href} key={index}>
+                                <a
+                                    className="dropdown-link"
+                                    href={link.href}
+                                    key={link.href}
+                                    aria-current={
+                                        pathname === link.href
+                                            ? 'page'
+                                            : undefined
+                                    }
+                                >
                                     {link.title}
                                 </a>
                             )
                         })}
                     </div>
-            </div>
+                </div>
             )}
         </>
     )
@@ -43,7 +80,7 @@ const Header = () => {
     return (
         <header className="navbar">
             <div className="image-container">
-                <a href='/'>
+                <a href="/">
                     <ImageAsset
                         asset={promptfulLogo}
                         alt="Prompful Logo"
@@ -92,14 +129,38 @@ const Header = () => {
                         </a>
                     </li>
                     <li className="button-list-mobile">
-                        <Button variant="quiet" size="md" href="/#" icon={null} className=''>Log in &#10140;</Button>
+                        <Button
+                            variant="quiet"
+                            size="md"
+                            href="/#"
+                            icon={null}
+                            className=""
+                        >
+                            Log in &#10140;
+                        </Button>
                     </li>
                 </ul>
-                 </nav>
-                <div className="button-list-desktop">
-                    <Button variant="quiet" size="md" icon={null} className='' href="/login">Log in &#10140;</Button>
-                    <Button variant="primary" size="md" icon={null} className='' href="/signup">Sign Up &#10140;</Button>
-                </div>
+            </nav>
+            <div className="button-list-desktop">
+                <Button
+                    variant="quiet"
+                    size="md"
+                    icon={null}
+                    className=""
+                    href="/login"
+                >
+                    Log in &#10140;
+                </Button>
+                <Button
+                    variant="primary"
+                    size="md"
+                    icon={null}
+                    className=""
+                    href="/signup"
+                >
+                    Sign Up &#10140;
+                </Button>
+            </div>
         </header>
     )
 }

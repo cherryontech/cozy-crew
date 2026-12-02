@@ -77,7 +77,7 @@ export default function PathfinderQuiz() {
 
     function handleSubmit() {
         localStorage.setItem('pathfinder-answers', JSON.stringify(answers))
-        window.location.href = '/learning-path'
+        window.location.href = '/pathfinder-quiz-results'
     }
 
     const nextLabel = isReview
@@ -104,8 +104,8 @@ export default function PathfinderQuiz() {
                         Get AI lessons and resources for your field
                     </h1>
                     <p className="mt-6 font-sans text-lg leading-relaxed text-[#3f3c3a]">
-                        Answer three quick questions. There's no need to make
-                        an account with us.
+                        Answer three quick questions. There's no need to make an
+                        account with us.
                     </p>
                     <p className="mt-6 font-sans text-[0.95rem] leading-relaxed text-[#3f3c3a]">
                         Don't see your job listed here? Check out our Resource
