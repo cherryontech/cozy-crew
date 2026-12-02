@@ -79,6 +79,7 @@ const DropdownMenu = () => {
 const Header = () => {
     return (
         <header className="navbar">
+            <div className='navbar-container'>
             <div className="image-container">
                 <a href="/">
                     <ImageAsset
@@ -140,26 +141,11 @@ const Header = () => {
                         </Button>
                     </li>
                 </ul>
-            </nav>
-            <div className="button-list-desktop">
-                <Button
-                    variant="quiet"
-                    size="md"
-                    icon={null}
-                    className=""
-                    href="/login"
-                >
-                    Log in &#10140;
-                </Button>
-                <Button
-                    variant="primary"
-                    size="md"
-                    icon={null}
-                    className=""
-                    href="/signup"
-                >
-                    Sign Up &#10140;
-                </Button>
+                 </nav>
+                <div className="button-list-desktop">
+                    <Button variant="quiet" size="md" icon={null} className='' href="/login">Log in &#10140;</Button>
+                    <Button variant="primary" size="md" icon={null} className='' href="/signup">Sign Up &#10140;</Button>
+                </div>
             </div>
         </header>
     )
