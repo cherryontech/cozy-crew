@@ -70,7 +70,7 @@ const AboutPage = () => {
                 </div>
                 <div className='image-container'>
                     <figure className='hero-figure'>
-                        <ImageAsset asset={hero_about_women_laptop} alt="two women in professional attire smile as they look down at a laptop screen depicting a graph while the woman nearest to it is pointing at the graph" />
+                        <ImageAsset asset={hero_about_women_laptop} alt="Two women in professional attire smile as they look down at a laptop screen depicting a graph. The woman nearest to it is pointing at the graph." />
                         <figcaption className='hero-caption'>
                             The future of work should be shaped by more women and other people of underrepresented genders, not fewer.
                         </figcaption>
@@ -83,7 +83,7 @@ const AboutPage = () => {
             <div className='tag-container'>
                     <label className='tag'>OUR MISSION</label>
             </div>
-                <h2 className='mission-title font-bold'>We help women and other people of underrepresented genders build their AI skills.</h2>
+                <h2 className='mission-title font-bold'>We help women and other people of underrepresented genders build their AI skills</h2>
             </div>
         </section>
         <section className="story-section" aria-labelledby='section-title'>
