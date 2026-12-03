@@ -9,7 +9,7 @@ type ReviewStepProps = {
 export default function ReviewStep({ answers, onEdit }: ReviewStepProps) {
     return (
         <section>
-            <p className="eyebrow">Review your answers</p>
+            <p className="eyebrow">REVIEW YOUR ANSWERS</p>
             <h1>Let's make sure this feels right</h1>
             <p>You can change any answer before we create your personalized suggestions.</p>
 
