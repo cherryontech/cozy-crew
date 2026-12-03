@@ -113,7 +113,7 @@ export default function PathfinderQuiz() {
                     </p>
                     <div className="mt-8">
                         <Button
-                            href="/resources"
+                            href="/resource-hub"
                             variant="secondary"
                             icon={<ArrowRightIcon />}
                             iconPosition="end"
