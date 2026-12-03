@@ -7,9 +7,9 @@ import promptfulLogo from '../assets/promptful-logo.svg'
 const dropdownLinks = [
     { title: 'Pathfinder Quiz', href: '/pathfinder-quiz' },
     { title: 'My Learning Path', href: '/learning-path' },
-    { title: 'Resource Hub', href: '/resources' },
-    { title: 'Careers Library', href: '/#' },
-    { title: 'My Progress', href: '/progress' },
+    { title: 'Resource Hub', href: '/resource-hub' },
+    { title: 'Careers Library', href: '/careers-library' },
+    { title: 'My Progress', href: '/my-progress' },
 ]
 
 const DropdownMenu = () => {
@@ -27,7 +27,7 @@ const DropdownMenu = () => {
                     <div className="dropdown-container text-body3 font-semibold">
                         {dropdownLinks.map((link, index) => {
                             return (
-                                <a className="" href={link.href} key={index}>
+                                <a className="dropdown-link" href={link.href} key={index}>
                                     {link.title}
                                 </a>
                             )
@@ -42,6 +42,7 @@ const DropdownMenu = () => {
 const Header = () => {
     return (
         <header className="navbar">
+            <div className='navbar-container'>
             <div className="image-container">
                 <a href='/'>
                     <ImageAsset
@@ -92,14 +93,15 @@ const Header = () => {
                         </a>
                     </li>
                     <li className="button-list-mobile">
-                        <Button variant="quiet" size="md" href="/#">Log in &#10140;</Button>
+                        <Button variant="quiet" size="md" href="/#" icon={null} className=''>Log in &#10140;</Button>
                     </li>
                 </ul>
                  </nav>
                 <div className="button-list-desktop">
-                    <Button variant="quiet" size="md" href="/#">Log in &#10140;</Button>
-                    <Button variant="primary" size="md" href="/#">Sign Up &#10140;</Button>
+                    <Button variant="quiet" size="md" icon={null} className='' href="/login">Log in &#10140;</Button>
+                    <Button variant="primary" size="md" icon={null} className='' href="/signup">Sign Up &#10140;</Button>
                 </div>
+            </div>
         </header>
     )
 }
