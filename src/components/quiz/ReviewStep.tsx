@@ -11,7 +11,7 @@ export default function ReviewStep({ answers, onEdit }: ReviewStepProps) {
         <section>
             <p className="eyebrow">REVIEW YOUR ANSWERS</p>
             <h1>Let's make sure this feels right</h1>
-            <p>You can change any answer before we create your personalized suggestions.</p>
+            <p>Confirm your choices. These will be used to create your personalized learning suggestions. If you’d like to change any answer, please do so now.</p>
 
             <dl className="mt-10">
                 {questions.map((q, index) => (
