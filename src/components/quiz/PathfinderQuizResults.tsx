@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import Button from '../Button'
 import {
+    QUIZ_RESULTS_KEY,
     buildPathfinderResults,
     readQuizAnswers,
     type ExternalResource,
@@ -168,6 +169,17 @@ export default function PathfinderQuizResults() {
         setResults(buildPathfinderResults(answers))
         setSavedResources(readSavedResources())
     }, [])
+
+    function handleRetake() {
+        const startOver = window.confirm(
+            'Retaking the Pathfinder Quiz will replace your current learning path and reset its progress. Are you sure you want to start over?'
+        )
+        if (!startOver) return
+
+        localStorage.removeItem(QUIZ_RESULTS_KEY)
+        localStorage.removeItem(SAVED_RESOURCES_KEY)
+        window.location.assign('/pathfinder-quiz')
+    }
 
     function toggleSaved(href: string) {
         setSavedResources((current) => {
@@ -386,11 +398,12 @@ export default function PathfinderQuizResults() {
                         experience level?
                     </p>
                     <Button
-                        href="/pathfinder-quiz"
                         variant="secondary"
                         icon={<ArrowRightIcon />}
                         iconPosition="end"
                         className="max-w-full shrink-0 whitespace-normal"
+                        onClick={handleRetake}
+                        href=''
                     >
                         Retake our Pathfinder Quiz
                     </Button>

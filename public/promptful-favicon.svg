@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="195 350 340 340" role="img" aria-label="Promptful">
+  <defs>
+    <linearGradient id="lavender-petal" x1="280" y1="425" x2="374" y2="574" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E5A9ED"/>
+      <stop offset="1" stop-color="#BC9EE7"/>
+    </linearGradient>
+    <linearGradient id="pink-petal" x1="330" y1="437" x2="451" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F58BCD"/>
+      <stop offset=".48" stop-color="#F34A9F"/>
+      <stop offset="1" stop-color="#E91E8C"/>
+    </linearGradient>
+    <linearGradient id="sparkle" x1="407" y1="366" x2="457" y2="443" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F04A9F"/>
+      <stop offset="1" stop-color="#E91E8C"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .leaf { fill: #171A44; }
+    @media (prefers-color-scheme: dark) { .leaf { fill: #FAF9F7; } }
+  </style>
+  <path class="leaf" fill="#171A44" d="M253 677 C253 654 251 631 255 610 C261 570 300 539 354 538 C359 576 353 607 333 632 C312 657 283 674 253 677Z"/>
+  <path fill="url(#pink-petal)" d="M280 430 C312 416 370 440 411 470 C438 490 453 509 452 531 C452 571 415 605 365 613 C380 585 376 563 364 548 C349 528 319 528 291 500 C277 481 275 452 280 430Z"/>
+  <path fill="url(#lavender-petal)" d="M280 430 C308 418 340 431 359 445 C379 460 384 482 384 511 C384 549 375 587 365 613 C373 588 369 566 356 550 C341 533 315 530 291 500 C277 481 275 452 280 430Z"/>
+  <path fill="url(#sparkle)" d="M431 362 C434 362 435 369 438 378 C446 396 458 402 473 406 C478 408 479 411 473 413 C452 419 441 430 435 450 C434 456 429 457 427 451 C420 430 410 420 389 413 C383 411 385 407 389 406 C410 399 421 391 427 371 C428 365 428 362 431 362Z"/>
+</svg>

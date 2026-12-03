@@ -117,6 +117,7 @@ export default function PathfinderQuiz() {
                             variant="secondary"
                             icon={<ArrowRightIcon />}
                             iconPosition="end"
+                            className=""
                         >
                             Go to Resource Hub
                         </Button>
@@ -143,6 +144,8 @@ export default function PathfinderQuiz() {
                             disabled={step === 0}
                             icon={<ArrowLeftIcon />}
                             iconPosition="start"
+                            className=""
+                            href=""
                         >
                             Back
                         </Button>
@@ -152,6 +155,7 @@ export default function PathfinderQuiz() {
                             icon={<ArrowRightIcon />}
                             iconPosition="end"
                             className="bg-[#c81e74] whitespace-normal hover:bg-[#a81258] sm:whitespace-nowrap"
+                            href=""
                         >
                             {nextLabel}
                         </Button>

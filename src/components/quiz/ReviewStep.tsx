@@ -42,6 +42,8 @@ export default function ReviewStep({ answers, onEdit }: ReviewStepProps) {
                                 onClick={() => onEdit(index)}
                                 aria-label={`Edit ${question.reviewLabel}`}
                                 className="shrink-0 text-[#c81e74]"
+                                href=''
+                                icon={null}
                             >
                                 Edit
                             </Button>
