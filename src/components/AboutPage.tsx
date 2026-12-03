@@ -154,7 +154,7 @@ const AboutPage = () => {
             <div className='section-container'>
                 <div className='value-top'>
                     <label className='tag'>OUR VALUES</label>
-                    <h3 className='values-title font-bold'>Human possibility before technical novelty.</h3>
+                    <h3 className='values-title font-bold'>Human possibility before technical novelty</h3>
                     <p className='text-body3 p-text'>
                         Learners are the focus, not their initial AI skills.
                     </p>
@@ -190,7 +190,7 @@ const AboutPage = () => {
         <section className="impact-section" aria-labelledby='impact-title'>
             <div className='section-container'>
                 <label className='tag'>OUR IMPACT SO FAR</label>
-                <h2 className='impact-title font-bold'>Skills you can use. Confidence you can see.</h2>
+                <h2 className='impact-title font-bold'>Skills you can use & confidence you can see</h2>
                 <div className='impact-card-list'>
                     {impact_cards.map(card => (
                         <ImpactCard title={card.title} description={card.description}/>
