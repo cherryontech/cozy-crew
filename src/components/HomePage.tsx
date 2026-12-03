@@ -51,8 +51,8 @@ const HomePage = () => {
             <div className="section-container">
                 <div className="left-container-hero">
                     <div className='tag text-body3'>HOME</div>
-                    <h1 className='font-bold'>Craft your path.</h1>
-                    <h1 className='font-bold'> Guide your future.</h1>
+                    <h1 className='font-bold'>Craft your path</h1>
+                    <h1 className='font-bold'> Guide your future</h1>
                     <p className='text-body2 p-text'>
                         Some women and other people of underrepresented genders need help growing their AI skills for today's job market. Many jobs now rely on this technology, but women and their peers often don't receive the necessary training for it. Promptful provides that training.
                     </p>
@@ -85,8 +85,8 @@ const HomePage = () => {
                         </ol>
                     </div>
                 <div className="righthand-flourish">
-                    <div>Your goals.</div>
-                    <div>Your path.</div>
+                    <div>Your goals</div>
+                    <div>Your path</div>
                     <div><ImageAsset asset={corner_down_left_44_pink} alt="corner arrow"/></div>
                 </div>
             </div>
