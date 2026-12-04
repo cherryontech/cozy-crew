@@ -1,0 +1,21 @@
+---
+import Layout from '../layouts/Layout.astro'
+import PathfinderQuizResults from '../components/quiz/PathfinderQuizResults'
+---
+
+<Layout title="Pathfinder Quiz Results">
+    <PathfinderQuizResults client:load />
+    <noscript>
+        <p class="mx-auto max-w-2xl px-6 py-16 text-center font-sans text-base text-[#3f3c3a]">
+            Your Pathfinder Quiz results stay in this browser. Turn on
+            JavaScript to view them, or go back to the
+            <a
+                class="font-semibold text-[#9b1858] underline"
+                href="/pathfinder-quiz"
+            >
+                Pathfinder Quiz
+            </a>
+            .
+        </p>
+    </noscript>
+</Layout>

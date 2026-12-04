@@ -20,7 +20,7 @@ function ArrowIcon() {
 
 export default function LearnLanding() {
     return (
-        <section className="mx-auto flex max-w-4xl flex-col items-center gap-6 rounded-3xl border border-black/10 bg-white px-6 py-16 text-center shadow-sm md:px-16">
+        <section className="m-15 mx-auto flex max-w-4xl flex-col items-center gap-6 rounded-3xl border border-black/10 bg-white px-6 py-16 text-center shadow-sm md:px-16">
             <p className="text-primary text-sm font-semibold tracking-[0.15em] uppercase">
                 Two ways to learn
             </p>
@@ -55,7 +55,7 @@ export default function LearnLanding() {
                     Start our Pathfinder Quiz
                 </Button>
                 <Button
-                    href="/resources"
+                    href="/resource-hub"
                     variant="secondary"
                     icon={<ArrowIcon />}
                     iconPosition="end"
