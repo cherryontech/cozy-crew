@@ -70,7 +70,7 @@ const AboutPage = () => {
                 </div>
                 <div className='image-container'>
                     <figure className='hero-figure'>
-                        <ImageAsset asset={hero_about_women_laptop} alt="two women in professional attire smile as they look down at a laptop screen depicting a graph while the woman nearest to it is pointing at the graph" />
+                        <ImageAsset asset={hero_about_women_laptop} alt="Two women in professional attire smile as they look down at a laptop screen depicting a graph. The woman nearest to it is pointing at the graph." />
                         <figcaption className='hero-caption'>
                             The future of work should be shaped by more women and other people of underrepresented genders, not fewer.
                         </figcaption>
@@ -83,7 +83,7 @@ const AboutPage = () => {
             <div className='tag-container'>
                     <label className='tag'>OUR MISSION</label>
             </div>
-                <h2 className='mission-title font-bold'>We help women and other people of underrepresented genders build their AI skills.</h2>
+                <h2 className='mission-title font-bold'>We help women and other people of underrepresented genders build their AI skills</h2>
             </div>
         </section>
         <section className="story-section" aria-labelledby='section-title'>
@@ -154,7 +154,7 @@ const AboutPage = () => {
             <div className='section-container'>
                 <div className='value-top'>
                     <label className='tag'>OUR VALUES</label>
-                    <h3 className='values-title font-bold'>Human possibility before technical novelty.</h3>
+                    <h3 className='values-title font-bold'>Human possibility before technical novelty</h3>
                     <p className='text-body3 p-text'>
                         Learners are the focus, not their initial AI skills.
                     </p>
@@ -190,7 +190,7 @@ const AboutPage = () => {
         <section className="impact-section" aria-labelledby='impact-title'>
             <div className='section-container'>
                 <label className='tag'>OUR IMPACT SO FAR</label>
-                <h2 className='impact-title font-bold'>Skills you can use. Confidence you can see.</h2>
+                <h2 className='impact-title font-bold'>Skills you can use & confidence you can see</h2>
                 <div className='impact-card-list'>
                     {impact_cards.map(card => (
                         <ImpactCard title={card.title} description={card.description}/>
