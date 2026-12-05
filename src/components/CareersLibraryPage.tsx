@@ -91,7 +91,7 @@ const CareersLibraryPage = () => {
     return (<>
         <section className='cl-hero-section'>
             <div className='cl-hero-content'>
-                <div className='tag text-body3'>CAREERS LIBRARY</div>
+                <label className='tag text-body3'>CAREERS LIBRARY</label>
                 <h1 className='font-bold'>Find the job that furthers your skills</h1>
                 <p className='text-body2 p-text'>
                     Explore career paths that work with AI, get the skills employers value, and take a
@@ -115,7 +115,7 @@ const CareersLibraryPage = () => {
             <div className='section-container'>
             <div className='cl-momentum-header'>
                 <div className='cl-momentum-title-group'>
-                    <div className='tag text-body3'>JOBS WITH MOMENTUM</div>
+                    <label className='tag text-body3'>JOBS WITH MOMENTUM</label>
                     <h2 className='font-bold cl-momentum-heading'>Careers with high AI growth</h2>
                 </div>
                 <Select
@@ -147,7 +147,7 @@ const CareersLibraryPage = () => {
         <section className='currently-know-section'>
             <div className='section-container'>
                 <div className='currently-know-header'>
-                    <div className='tag text-body3'>START WITH WHAT YOU ALREADY KNOW</div>
+                    <label className='tag text-body3'>START WITH WHAT YOU ALREADY KNOW</label>
                     <h2 className='font-bold'>Add to your current skill set</h2>
                     <p className='text-body2 p-text'>
                         Every learning pathway teaches you AI techniques that work with your current career knowledge.
@@ -163,7 +163,7 @@ const CareersLibraryPage = () => {
         <section className='career-based-section'>
             <div className='section-container'>
                 <div className='career-based-header'>
-                    <div className='tag text-body3'>CAREER-BASED LEARNING</div>
+                    <label className='tag text-body3'>CAREER-BASED LEARNING</label>
                     <h2 className='font-bold'>From UX designer to AI experience strategist</h2>
                     <p className='text-body2 p-text'>Learn AI framing, evaluation, and facilitation in a relevant, guided learning pathway.</p>
                 </div>
@@ -173,7 +173,7 @@ const CareersLibraryPage = () => {
         <section className='keep-going-section'>
             <div className='section-container'>
                 <div className='keep-going-header'>
-                    <div className='tag text-body3'>KEEP GOING</div>
+                    <label className='tag text-body3'>KEEP GOING</label>
                     <h2 className='font-bold'>AI is for everyone</h2>
                     <p className='text-body2 p-text'>Everyone can get better at a skill if they keep practicing. Growing in AI allows women and their peers to grow in their careers and get the jobs and recognition they deserve.</p>
                 </div>
@@ -187,7 +187,7 @@ const CareersLibraryPage = () => {
         <section className='start-journey-section'>
             <div className='section-container'>
             <div className='start-journey-header'>
-                <div className='tag text-body3'>START YOUR JOURNEY TODAY</div>
+                <label className='tag text-body3'>START YOUR JOURNEY TODAY</label>
                 <h2 className='font-bold'>Discover a learning path that moves you forward</h2>
                 <p className='text-body2 p-text'>Answer a few questions to get a career-based learning path shaped by your experience and goals.</p>
             </div>
