@@ -59,7 +59,7 @@ const ResourceHub = () => {
         <section className='rh-hero-section'>
             <div className="section-container">
                 <div className='top-container'>
-                    <div className="tag text-body3">RESOURCE HUB</div>
+                    <label className="tag text-body3">RESOURCE HUB</label>
                     <h1 className='font-bold'>Discover other lessons from around the web</h1>
                     <div className='p-wrapper'>
                         <p className='text-body2 p-text'>Check out these Al lessons and resources from Al professionals outside Promptful. Compare each source, lesson format, learning time, course price, and skill level to choose the best resource for you before you commit. These external resources will take you out of our website and open in a new tab.</p>
@@ -70,7 +70,7 @@ const ResourceHub = () => {
                 <div className='external-resources section-purple'>
                     <div className='section-container'>
                         <div className='tag-container'>
-                            <div className="tag text-body3">BEFORE YOU GO</div>
+                            <label className="tag text-body3">BEFORE YOU GO</label>
                         </div>
                         <h3 className='title font-bold'>About external resource</h3>
                         <p className='description text-body2 p-text'>
@@ -105,7 +105,7 @@ const ResourceHub = () => {
         </section>
         <section className="rh-feedback-section section-purple">
             <div className="section-container">
-                <div className="tag text-body3">LEAVE US FEEDBACK</div>
+                <label className="tag text-body3">LEAVE US FEEDBACK</label>
                 <h3 className='title font-bold'>Know a resource that you think we should add? See a broken or incorrect link?</h3>
                 <p className='description text-body2 p-text'>Fill out the related form to let us know. We'll review the answers before deciding to add suggested resources or fix reported errors.</p>
                 <div className='btn-list'>
@@ -137,7 +137,7 @@ const CareerAreaCard = ({ careerAreaData }: CareerAreaCardProps) => {
             <div className="stat level t-body3"><div>Level:</div><div className='font-bold'>{level}</div></div>
         </div>
         <div className='btn-list'>
-            <Button variant='secondary' target='_blank' className='career-area-card-btn' icon={null} href={`${btnLink}`}><span className='btn-text'>{buttonText}</span></Button>
+            <Button variant='secondary' target='_blank' className='career-area-card-btn resource-link-btn' icon={null} href={`${btnLink}`}><span className='btn-text'>{buttonText}</span></Button>
             <Button variant='secondary' className='career-area-card-btn' icon={null} href="#"><span className='btn-text'>Save to My Progress</span></Button>
         </div>
     </div>);
