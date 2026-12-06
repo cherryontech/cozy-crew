@@ -323,7 +323,7 @@ export function buildPathfinderResults(
 
     return {
         title: path.title,
-        summary: `This learning path fits your ${path.workPhrase}, your selected ${answers.skill} AI skill level, and the ${answers.time} you have available to learn each day.`,
+        summary: `This learning path fits your ${path.workPhrase}, your selected AI skill level (${answers.skill.toLowerCase()}), and the ${answers.time} you have available to learn each day.`,
         career: answers.career,
         skill: answers.skill,
         dailyTime: `${answers.time}/day`,

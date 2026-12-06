@@ -175,6 +175,12 @@ section {
     flex-wrap: wrap;
     width: fit-content;
     font-size: 12px;
+    font-weight: var(--font-weight-bold);
+}
+
+.resource-link-btn {
+    color: #b92d73;
+    border: 1px solid #b92d73;
 }
 
 .career-area-card-btn .btn-text {
@@ -224,6 +230,9 @@ section {
     section {
         padding: 30px 25px; 
     }
+    .section-container {
+        width: min(100% - 40px, 1416px);
+    }
     .career-area-select {
         flex-direction: row;
         justify-content: start;
@@ -239,7 +248,14 @@ section {
         grid-area: 2 / 1 / 2 / 4;
     }
 }
-@media (min-width: 56rem){
+@media (min-width: 59rem){
+    .section-container {
+        width: min(100% - 140px, 1416px);
+    }
+    .rh-hero-section .top-container {
+        width: 750px;
+        align-self: start;
+    }
     .career-area-cards-container {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
