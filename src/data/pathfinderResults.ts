@@ -65,7 +65,7 @@ const careerPaths: Record<CareerArea, CareerPath> = {
         lessonTitle: 'Organizing Care Questions with AI',
         lessonDescription:
             'Use AI to organize recurring care questions while keeping source evidence, uncertainty, and your own clinical judgment visible.',
-        firstStep: 'Learn about organizing care questions with AI.',
+        firstStep: 'Learn about organizing care questions with AI',
         resources: [
             {
                 title: 'Ethics and governance of AI for health',
@@ -119,7 +119,7 @@ const careerPaths: Record<CareerArea, CareerPath> = {
         lessonTitle: 'Organizing Research Themes with AI',
         lessonDescription:
             'Use AI to organize recurring needs while keeping source evidence, contradictions, and your own research judgment visible.',
-        firstStep: 'Learn about organizing research themes with AI.',
+        firstStep: 'Learn about organizing research themes with AI',
         resources: [
             {
                 title: 'Using AI for UX Work: Study Guide',
@@ -173,7 +173,7 @@ const careerPaths: Record<CareerArea, CareerPath> = {
         lessonTitle: 'Framing Product Decisions with AI',
         lessonDescription:
             'Use AI to frame recurring product decisions while keeping evidence, tradeoffs, and your own product judgment visible.',
-        firstStep: 'Learn about framing product decisions with AI.',
+        firstStep: 'Learn about framing product decisions with AI',
         resources: [
             {
                 title: 'People + AI Guidebook',
@@ -227,7 +227,7 @@ const careerPaths: Record<CareerArea, CareerPath> = {
         lessonTitle: 'Planning Learning Activities with AI',
         lessonDescription:
             'Use AI to plan recurring learning activities while keeping learner needs, source material, and your own teaching judgment visible.',
-        firstStep: 'Learn about planning learning activities with AI.',
+        firstStep: 'Learn about planning learning activities with AI',
         resources: [
             {
                 title: 'Artificial intelligence in education',
