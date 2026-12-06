@@ -108,8 +108,7 @@ export default function PathfinderQuiz() {
                         account with us.
                     </p>
                     <p className="mt-6 font-sans text-[0.95rem] leading-relaxed text-[#3f3c3a]">
-                        Don't see your job listed here? Check out our Resource
-                        Hub to explore other AI lessons from around the web.
+                        Want to learn from AI professionals outside Promptful? Check out our Resource Hub to explore AI lessons from around the web.
                     </p>
                     <div className="mt-8">
                         <Button
